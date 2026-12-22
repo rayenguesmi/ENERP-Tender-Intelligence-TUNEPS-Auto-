@@ -1,0 +1,63 @@
+{
+  "code": "200",
+  "payload": {
+    "total": 264937,
+    "data": [
+      {
+        "publicDt": "2026-12-18 15:21:49.740974",
+        "spShopMasterId": 386111,
+        "shopModSeq": "00",
+        "instNm": "Centre Informatique du Ministère de la Santé",
+        "shopNmEn": "Disque Dur Interne SSD de capacité 512Go NVME PCIe M2.2280",
+        "shopNmFr": "Disque Dur Interne SSD de capacité 512Go NVME PCIe M2.2280 ",
+        "spRecvEndDt": "2026-12-22 14:00:00.0",
+        "shopNo": "S20261204050",
+        "shopNmAr": "Disque Dur Interne SSD de capacité 512Go NVME PCIe M2.2280 "
+      },
+      {
+        "publicDt": "2026-12-18 15:11:38.956423",
+        "spShopMasterId": 386110,
+        "shopModSeq": "00",
+        "instNm": "Centre de Biotechnologie de Sfax",
+        "shopNmEn": "Recrutement d’un prestataire de service et d’ingénierie informatique pour la mission : conception, développement et mise en œuvre de la plateforme ICT-HERACLES (Digital Knowledge Hub « IA en santé ») pour le cbs sfax avec designation d'un auditeur  de sécurité ",
+        "shopNmFr": "Recrutement d’un prestataire de service et d’ingénierie informatique pour la mission : conception, développement et mise en œuvre de la plateforme ICT-HERACLES (Digital Knowledge Hub « IA en santé ») pour le cbs sfax avec designation d'un auditeur  de sécurité ",
+        "spRecvEndDt": "2027-01-06 10:00:00.0",
+        "shopNo": "S20261204049",
+        "shopNmAr": "Recrutement d’un prestataire de service et d’ingénierie informatique pour la mission : conception, développement et mise en œuvre de la plateforme ICT-HERACLES (Digital Knowledge Hub « IA en santé ») pour le cbs sfax avec designation d'un auditeur  de sécurité "
+      },
+      {
+        "publicDt": "2026-12-18 15:04:56.458983",
+        "spShopMasterId": 386109,
+        "shopModSeq": "00",
+        "instNm": "Société des Services Nationaux et des Résidences",
+        "shopNmEn": "Désignation d'un ingénieur conseil (et/ou) un bureau d'étude sécurité incendie ",
+        "shopNmFr": "Désignation d'un ingénieur conseil (et/ou) un bureau d'étude sécurité incendie ",
+        "spRecvEndDt": "2026-12-31 10:00:00.0",
+        "shopNo": "S20261204048",
+        "shopNmAr": "Désignation d'un ingénieur conseil (et/ou) un bureau d'étude sécurité incendie "
+      },
+      {
+        "publicDt": "2026-12-18 14:56:44.465399",
+        "spShopMasterId": 386107,
+        "shopModSeq": "00",
+        "instNm": "Ministère de la Défense Nationale",
+        "shopNmEn": "أشغال نجارة حديدية لفائدة الإدارة العامة للأشغال",
+        "shopNmFr": "أشغال نجارة حديدية لفائدة الإدارة العامة للأشغال",
+        "spRecvEndDt": "2026-12-23 10:00:00.0",
+        "shopNo": "S20261204046",
+        "shopNmAr": "أشغال نجارة حديدية لفائدة الإدارة العامة للأشغال"
+      },
+      {
+        "publicDt": "2026-12-18 14:54:06.499216",
+        "spShopMasterId": 386106,
+        "shopModSeq": "00",
+        "instNm": "Hopital Régional Mahress",
+        "shopNmEn": "استشارة عدد03/2027 أكياس (فضلات +أدوية+ أرشيف)",
+        "shopNmFr": "استشارة عدد03/2027 أكياس (فضلات +أدوية+ أرشيف)",
+        "spRecvEndDt": "2026-12-28 12:00:00.0",
+        "shopNo": "S20261204045",
+        "shopNmAr": "استشارة عدد03/2027 أكياس (فضلات +أدوية+ أرشيف)"
+      }
+    ]
+  }
+}

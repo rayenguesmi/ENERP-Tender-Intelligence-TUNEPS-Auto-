@@ -1,0 +1,80 @@
+{
+  "code": "200",
+  "payload": {
+    "total": 65699,
+    "data": [
+      {
+        "bdRecvEndDt": "2020-08-21 09:00:00.0",
+        "bidInstNm": "Gouvernorat Kasserine",
+        "bidNmEn": "اقتناء معدات نظافة وطرقات  لفائدة البلديات المحدثة بولاية القصرين موزعة على 09 أقساط",
+        "publicDt": "2020-07-19 10:56:00 000 000",
+        "publicYn": "Y",
+        "bidModSeq": "00",
+        "bidNo": "20200700414",
+        "bidNmAr": "اقتناء معدات نظافة وطرقات  لفائدة البلديات المحدثة بولاية القصرين موزعة على 09 أقساط",
+        "bidNmFr": "اقتناء معدات نظافة وطرقات  لفائدة البلديات المحدثة بولاية القصرين موزعة على 09 أقساط",
+        "epBidMasterId": 1
+      },
+      {
+        "bdRecvEndDt": "2018-04-20 10:00:00.0",
+        "bidInstNm": "Direction Régionale de l’Equipement, de l’Habitat et de l’Aménagement du Territoire de Tunis",
+        "bidNmEn": "travaux de signalisation horizontale et amélioration du dispositif de sécurité routier sur diverses routes relevant de la direction régionale de l’équipement de Tunis (programme 2018).",
+        "publicDt": "2018-03-23 15:38:51.08809",
+        "publicYn": "Y",
+        "bidModSeq": "00",
+        "bidNo": "20180300072",
+        "bidNmAr": "أشغال تدعيم الإشارات العمودية وانجاز  الإشارات الأفقية بالطرقات الراجعة بالنظر إلى الإدارة الجهوية للتجهيز بتونس\r\n (برنامج 2018).",
+        "bidNmFr": "travaux de signalisation horizontale et amélioration du dispositif de sécurité routier sur diverses routes relevant de la direction régionale de l’équipement de Tunis (programme 2018).",
+        "epBidMasterId": 3
+      },
+      {
+        "bdRecvEndDt": "2020-08-21 09:30:00.0",
+        "bidInstNm": "Gouvernorat Kasserine",
+        "bidNmEn": "إتمام أشغال تهيئة وتعبيد مسلك مدينة تالة - عين العرعارة",
+        "publicDt": "2020-07-19 11:22:00 000 000",
+        "publicYn": "Y",
+        "bidModSeq": "00",
+        "bidNo": "20200700415",
+        "bidNmAr": "إتمام أشغال تهيئة وتعبيد مسلك مدينة تالة - عين العرعارة",
+        "bidNmFr": "إتمام أشغال تهيئة وتعبيد مسلك مدينة تالة - عين العرعارة",
+        "epBidMasterId": 4
+      },
+      {
+        "bdRecvEndDt": "2020-08-25 09:30:00.0",
+        "bidInstNm": "Gouvernorat Kasserine",
+        "bidNmEn": "أشغال تهيئة فضاءات للطفولة المبكرة بنادي الأطفال بحيدرة",
+        "publicDt": "2020-07-19 16:33:00 000 000",
+        "publicYn": "Y",
+        "bidModSeq": "00",
+        "bidNo": "20200700416",
+        "bidNmAr": "أشغال تهيئة فضاءات للطفولة المبكرة بنادي الأطفال بحيدرة",
+        "bidNmFr": "أشغال تهيئة فضاءات للطفولة المبكرة بنادي الأطفال بحيدرة",
+        "epBidMasterId": 5
+      },
+      {
+        "bdRecvEndDt": "2020-09-08 09:00:00.0",
+        "bidInstNm": "Commissariat régional de l’éducation de Kébili",
+        "bidNmEn": "fourniture de matériel bureautique et informatique pour le compte de la commissariat régionale de l’éducation de kebili  et établissements scolaires pour l’année 2020, la 3 iem fois",
+        "publicDt": "2020-08-19 09:10:00 000 000",
+        "publicYn": "Y",
+        "bidModSeq": "00",
+        "bidNo": "20200800334",
+        "bidNmAr": "اقتناء مواد مكتبية و مستلزمات الإعلامية لفائدة المندوبية الجهوية للتربية بقبلي  و المؤسسات التربوية لسنة 2020 للمرة الثالثة",
+        "bidNmFr": "fourniture de matériel bureautique et informatique pour le compte de la commissariat régionale de l’éducation de kebili  et établissements scolaires pour l’année 2020, la 3 iem fois",
+        "epBidMasterId": 6
+      },
+      {
+        "bdRecvEndDt": "2020-09-09 09:00:00.0",
+        "bidInstNm": "Société Tunisienne d’Electricité et de Gaz",
+        "bidNmEn": "Marché cadre annuel renouvelable deux fois pour l’acquisition de pré-imprimés \" Fiches relève BT-MT\"",
+        "publicDt": "2020-07-20 10:52:00 000 000",
+        "publicYn": "Y",
+        "bidModSeq": "00",
+        "bidNo": "20200700420",
+        "bidNmAr": "Marché cadre annuel renouvelable deux fois pour l’acquisition de pré-imprimés \" Fiches relève BT-MT\"",
+        "bidNmFr": "Marché cadre annuel renouvelable deux fois pour l’acquisition de pré-imprimés \" Fiches relève BT-MT",
+        "epBidMasterId": 8
+      }
+    ]
+  }
+}
